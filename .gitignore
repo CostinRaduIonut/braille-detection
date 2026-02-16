@@ -1,0 +1,5 @@
+detection/detection_dataset/
+temp/
+detection/recognition_dataset/
+images_output/
+detection/recognition_dataset_unorganized
